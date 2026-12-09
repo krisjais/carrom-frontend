@@ -77,15 +77,15 @@ export default function AdminLoginPage() {
         <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
           <div className="space-y-1.5 text-left">
             <label className="text-xs font-semibold text-[#F7F4EC]/90 block">
-              Admin Email Address
+              Admin Email or Username
             </label>
             <input
-              type="email"
+              type="text"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@carrom.edu"
-              autoComplete="email"
+              placeholder="admin"
+              autoComplete="username"
               className="w-full h-11 sm:h-12 bg-white/10 hover:bg-white/[0.14] focus:bg-white/15 px-4 text-sm text-white placeholder:text-white/40 rounded-xl border border-white/20 focus:outline-none focus:border-[#C2A268] transition-all"
             />
           </div>
