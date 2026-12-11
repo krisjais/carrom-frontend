@@ -4,6 +4,7 @@ import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
+import { RifahLogo } from '@/components/common/RifahLogo';
 import {
   Search,
   Bell,
@@ -94,15 +95,15 @@ export const Navbar = () => {
         <div className="flex items-center justify-between h-16 sm:h-18">
           
           {/* ========================================================= */}
-          {/* 1. LEFT BRAND CAPSULE: [ (O) Carrom ]                       */}
+          {/* 1. LEFT BRAND CAPSULE: Rifah / RPL Logo                   */}
           {/* ========================================================= */}
           <Link
             href="/"
-            className="group inline-flex items-center gap-2.5 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl bg-[#3E342B] dark:bg-[#1D1C19] border border-[#4A4238] dark:border-[#2E2B26] shadow-sm hover:bg-[#2D251E] transition-all shrink-0"
+            className="group inline-flex items-center gap-2.5 pr-3 pl-1.5 py-1 rounded-xl bg-[#3E342B] dark:bg-[#1D1C19] border border-[#4A4238] dark:border-[#2E2B26] shadow-sm hover:bg-[#2D251E] transition-all shrink-0"
           >
-            <CarromBoardIcon className="w-4 h-4 sm:w-4.5 sm:h-4.5 text-[#F7F4EC] group-hover:scale-110 transition-transform" />
-            <span className="font-sans font-medium text-xs sm:text-sm tracking-tight text-[#F7F4EC]">
-              Carrom
+            <RifahLogo className="h-6 sm:h-7 w-auto" rounded="rounded-lg" />
+            <span className="font-sans font-bold text-xs sm:text-sm tracking-tight text-[#F7F4EC]">
+              RPL
             </span>
           </Link>
 

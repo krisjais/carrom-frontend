@@ -91,7 +91,7 @@ export function ChessHeroCard({ stats }) {
 
             {/* High-Contrast Supporting Copy */}
             <p className="text-sm sm:text-base text-[#302E28] dark:text-[#DDD8CE] font-sans font-medium leading-relaxed max-w-lg">
-              Welcome to the official Intra-College Chess Championship. Compete under strict 10-minute blitz timers, accumulate material points, and claim the collegiate crown.
+              Welcome to the official RPL Chess Championship by Rifah Chamber Of Commerce And Industry. Compete under strict 10-minute blitz timers, accumulate material points, and claim the championship crown.
             </p>
 
             {/* Dual Pill CTA Buttons with High Contrast in Both Modes */}

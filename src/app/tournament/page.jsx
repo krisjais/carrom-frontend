@@ -42,7 +42,7 @@ export default function TournamentPage() {
               </span>
             </div>
             <h1 className="text-2xl sm:text-5xl font-serif font-black tracking-tight text-[#171614] dark:text-[#F7F4EC] leading-[1.1]">
-              {tournament?.title || 'Annual Intra-College Carrom Championship'}
+              {tournament?.title || 'RPL Carrom Championship — Rifah'}
             </h1>
             <p className="text-xs sm:text-sm text-[#6F6A60] dark:text-[#A8A194] leading-relaxed max-w-xl font-sans pt-1">
               The premier intra-collegiate carrom showdown featuring single-elimination knockout brackets, computerized Swiss draws, and live digital scorekeeping on the Main Board.

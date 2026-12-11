@@ -6,24 +6,24 @@ import { ChessThemeProvider } from '@/context/ChessThemeContext';
 import { AppShell } from '@/components/layout/AppShell';
 
 export const metadata = {
-  title: 'Alliance Companies Staff Championship 2026 | Carrom & Chess',
-  description: 'Official Carrom and Chess championship for Alliance Companies staff, featuring fixtures, live scores, and standings.',
+  title: 'RPL 2026 — Rifah Championship | Carrom & Chess',
+  description: 'Official RPL Carrom and Chess championship for Rifah Chamber Of Commerce And Industry, featuring fixtures, live scores, and standings.',
   openGraph: {
-    title: 'Alliance Companies Staff Championship 2026 | Carrom & Chess',
-    description: 'Official Carrom and Chess championship for Alliance Companies staff, featuring fixtures, live scores, and standings.',
-    siteName: 'Alliance Companies Staff Championship',
+    title: 'RPL 2026 — Rifah Championship | Carrom & Chess',
+    description: 'Official RPL Carrom and Chess championship for Rifah Chamber Of Commerce And Industry, featuring fixtures, live scores, and standings.',
+    siteName: 'RPL • Rifah Championship',
     type: 'website',
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary',
-    title: 'Alliance Companies Staff Championship 2026 | Carrom & Chess',
-    description: 'Official Carrom and Chess championship for Alliance Companies staff, featuring fixtures, live scores, and standings.',
+    title: 'RPL 2026 — Rifah Championship | Carrom & Chess',
+    description: 'Official RPL Carrom and Chess championship for Rifah Chamber Of Commerce And Industry, featuring fixtures, live scores, and standings.',
   },
   icons: {
-    icon: '/icon.svg',
-    shortcut: '/icon.svg',
-    apple: '/icon.svg',
+    icon: '/rifah-icon.png',
+    shortcut: '/rifah-icon.png',
+    apple: '/rifah-icon.png',
   },
 };
 

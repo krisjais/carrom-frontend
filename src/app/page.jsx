@@ -26,6 +26,7 @@ import {
   CategoryCoinPair
 } from '@/components/ui/CarromElements';
 import { CarromMatchTimer } from '@/components/common/CarromMatchTimer';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 const FORMAT_STAGES = [
   {
@@ -103,16 +104,17 @@ export default function HomePage() {
             {/* Left Column: Statement & Action Buttons */}
             <div className="lg:col-span-7 flex flex-col items-start text-left space-y-5 sm:space-y-7">
               {/* Eyebrow Label */}
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-3">
+                <RifahLogo className="h-8 sm:h-9 w-auto" rounded="rounded-xl" showTagline />
                 <span className="eyebrow-label text-[10px] sm:text-[11px]">
-                  {stats?.tournament?.title ? `${stats.tournament.title.toUpperCase()} ${stats.tournament.edition || ''}` : 'INTRA-COLLEGIATE CHAMPIONSHIP 2026'}
+                  {stats?.tournament?.title ? `${stats.tournament.title.toUpperCase()} ${stats.tournament.edition || ''}` : 'RPL • RIFAH CHAMPIONSHIP 2026'}
                 </span>
               </div>
 
               {/* Large Serif Editorial Headline */}
               <div className="space-y-1">
                 <h1 className="text-4xl sm:text-7xl lg:text-8xl font-serif font-black tracking-tight text-[#171614] dark:text-[#F7F4EC] leading-none">
-                  CARROM
+                  RPL CARROM
                 </h1>
                 <p className="text-xl sm:text-4xl lg:text-5xl font-serif italic text-[#6F6A60] dark:text-[#A39C8F] tracking-tight font-normal">
                   Play. Compete. Connect.

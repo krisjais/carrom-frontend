@@ -110,7 +110,7 @@ export default function AdminRulesPage() {
                 type="text"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
-                placeholder="College Carrom Championship"
+                placeholder="RPL — Rifah Carrom Championship"
                 className="w-full h-11 bg-white dark:bg-[#181C1F] px-4 text-xs text-[#3E342B] dark:text-[#F5F1E8] rounded-xl border border-[#D5C4A1] dark:border-[#2B3034] focus:outline-none focus:border-[#E74C3C]"
               />
             </div>

@@ -24,12 +24,12 @@ export function TournamentHero({ stats }) {
           {/* Eyebrow badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1F242C] border border-[#F2C94C]/30 text-[#F2C94C] text-xs font-mono font-bold uppercase tracking-widest">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Collegiate Speed Chess Championship 2026</span>
+            <span>RPL • Rifah Speed Chess Championship 2026</span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-6xl font-extrabold text-[#F5F1E8] font-display tracking-tight leading-none uppercase">
-            CHESS CHAMPIONSHIP <span className="text-[#F2C94C]">2026</span>
+            RPL CHESS <span className="text-[#F2C94C]">2026</span>
           </h1>
 
           {/* Tagline */}

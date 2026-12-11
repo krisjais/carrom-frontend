@@ -17,7 +17,7 @@ import {
   X,
   Radio
 } from 'lucide-react';
-import { CarromCoin } from '@/components/ui/CarromElements';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 export const AdminSidebar = ({ isOpen = false, onClose = () => {} }) => {
   const pathname = usePathname();
@@ -72,15 +72,13 @@ export const AdminSidebar = ({ isOpen = false, onClose = () => {} }) => {
         {/* Brand Header */}
         <div className="p-6 border-b border-[#4A4238] dark:border-[#2B3034] flex items-center justify-between">
           <Link href="/admin" onClick={handleLinkClick} className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-full bg-white dark:bg-[#15191C] flex items-center justify-center border border-[#D5C4A1] dark:border-[#2B3034] shadow-xs group-hover:scale-105 transition-transform">
-              <CarromCoin type="queen" size="xs" />
-            </div>
+            <RifahLogo className="h-8 w-auto max-w-[96px]" rounded="rounded-lg" />
             <div>
               <span className="font-serif font-bold text-white dark:text-[#F5F1E8] text-base block leading-none tracking-tight">
-                CARROM<span className="italic font-normal text-[#E74C3C] ml-0.5">ADMIN</span>
+                RPL<span className="italic font-normal text-[#E74C3C] ml-1">ADMIN</span>
               </span>
               <span className="text-[9px] text-[#D5C4A1] dark:text-[#D4A94C] font-sans font-bold tracking-[0.18em] uppercase block mt-1">
-                CONTROL ROOM
+                RIFAH CONTROL
               </span>
             </div>
           </Link>

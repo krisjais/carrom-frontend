@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { CATEGORIES } from '@/lib/constants';
-import { CarromCoin } from '@/components/ui/CarromElements';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 export const Footer = () => {
   return (
@@ -11,15 +11,13 @@ export const Footer = () => {
           {/* Col 1: Brand Summary */}
           <div className="space-y-3.5">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-[#24221E] border border-[#38342E] flex items-center justify-center">
-                <CarromCoin type="queen" size="xs" />
-              </div>
+              <RifahLogo className="h-9 w-auto" rounded="rounded-lg" />
               <span className="font-serif font-bold text-[#F7F4EC] text-xl tracking-tight">
-                CARROM<span className="italic font-normal text-[#D93829] ml-1">CHAMPIONSHIP</span>
+                RPL<span className="italic font-normal text-[#D93829] ml-1.5">RIFAH</span>
               </span>
             </div>
             <p className="text-[12px] text-[#A39C8F] leading-relaxed max-w-xs font-sans">
-              College Carrom Championship 2026. A modern collegiate sports platform celebrating precision, strategy, and official competition on the Main Carrom Board.
+              RPL Championship 2026 by Rifah Chamber Of Commerce And Industry — celebrating precision, strategy, and official competition on the Main Carrom Board.
             </p>
           </div>
 
@@ -68,7 +66,7 @@ export const Footer = () => {
         </div>
 
         <div className="pt-6 border-t border-[#24221E] dark:border-[#2E2B26] flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#6F6A60] font-mono">
-          <p>© 2026 Intra-College Carrom Championship. Editorial Sports Standard.</p>
+          <p>© 2026 RPL • Rifah Chamber Of Commerce And Industry. All rights reserved.</p>
           <p className="text-[#C2A268]">Single Main Carrom Board • Single-Game Knockout</p>
         </div>
       </div>

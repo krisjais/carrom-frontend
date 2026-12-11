@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import Link from 'next/link';
 import { useChessTheme } from '@/context/ChessThemeContext';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 export default function ChessLoginPage() {
   const router = useRouter();
@@ -93,14 +94,10 @@ export default function ChessLoginPage() {
         {/* Top Branding in Hero */}
         <div className="relative z-10 flex items-center justify-between">
           <Link href="/chess" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-[#FAF8F3] text-[#0D0D0D] flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform shrink-0">
-              <svg className="w-5 h-5 fill-current shrink-0" width="20" height="20" style={{ width: '20px', height: '20px', maxWidth: '20px', maxHeight: '20px' }} viewBox="0 0 24 24">
-                <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z" />
-              </svg>
-            </div>
+            <RifahLogo className="h-9 w-auto" rounded="rounded-xl" showTagline />
             <div>
               <span className="text-base font-bold tracking-tight text-[#FAF8F3] block leading-none font-serif">
-                CHESS CHAMPIONSHIP
+                RPL CHESS • RIFAH
               </span>
               <span className="text-[10px] uppercase tracking-widest text-[#A8A49C] font-mono font-medium block pt-1">
                 COMPETITOR & DIRECTORS PORTAL

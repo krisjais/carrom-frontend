@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Trophy, Shield, Users, Swords, UserPlus, Menu, X, Lock, User } from 'lucide-react';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 export function ChessNavbar() {
   const pathname = usePathname();
@@ -29,14 +30,10 @@ export function ChessNavbar() {
           
           {/* Logo & Branding */}
           <Link href="/chess" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#F2C94C] to-[#D4A94C] p-0.5 shadow-md group-hover:scale-105 transition-transform">
-              <div className="w-full h-full bg-[#0B0D0E] rounded-[10px] flex items-center justify-center">
-                <span className="text-xl font-bold text-[#F2C94C] font-display">♟</span>
-              </div>
-            </div>
+            <RifahLogo className="h-8 w-auto" rounded="rounded-lg" />
             <div>
-              <span className="text-xs uppercase tracking-widest text-[#F2C94C] font-mono font-bold block">Championship 2026</span>
-              <span className="text-lg font-bold text-[#F5F1E8] font-display tracking-wide group-hover:text-[#F2C94C] transition-colors">CHESS CHAMPIONSHIP</span>
+              <span className="text-xs uppercase tracking-widest text-[#F2C94C] font-mono font-bold block">RPL 2026</span>
+              <span className="text-lg font-bold text-[#F5F1E8] font-display tracking-wide group-hover:text-[#F2C94C] transition-colors">RIFAH CHESS CHAMPIONSHIP</span>
             </div>
           </Link>
 

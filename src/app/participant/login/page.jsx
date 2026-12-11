@@ -6,6 +6,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useAuth } from '@/context/AuthContext';
 import { Eye, EyeOff, ArrowRight, ShieldCheck } from 'lucide-react';
+import { RifahLogo } from '@/components/common/RifahLogo';
 
 export default function ParticipantLoginPage() {
   const router = useRouter();
@@ -52,9 +53,12 @@ export default function ParticipantLoginPage() {
         
         {/* Brand Header */}
         <div className="text-center space-y-2 mb-6">
+          <div className="flex justify-center pb-1">
+            <RifahLogo className="h-9 w-auto" rounded="rounded-xl" showTagline />
+          </div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[10px] font-mono tracking-widest uppercase text-[#C2A268]">
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>INTRA-COLLEGE CHAMPIONSHIP</span>
+            <span>RPL • RIFAH CHAMPIONSHIP</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-serif font-black tracking-tight text-white leading-tight">
             Athlete Sign In

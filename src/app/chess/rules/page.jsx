@@ -118,7 +118,7 @@ export function ChessRulesPage() {
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-2 h-2 rounded-full bg-amber-600 dark:bg-amber-400" />
                 <span className="text-[11px] font-mono uppercase tracking-[0.25em] text-[#77736B] dark:text-[#8E8E93] font-semibold">
-                  NEXCORE INSTITUTE OF TECHNOLOGY • INDOOR SPORTS TOURNAMENT 2026
+                  RIFAH CHAMBER OF COMMERCE AND INDUSTRY • RPL INDOOR SPORTS 2026
                 </span>
               </div>
               <h1 className="text-3xl sm:text-5xl font-serif font-bold text-[#171715] dark:text-[#FAF8F3] tracking-tight leading-[1.1]">
